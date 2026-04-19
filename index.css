@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-zinc-950 text-zinc-100 font-sans;
+}
+
+.chat-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #27272a;
+}
